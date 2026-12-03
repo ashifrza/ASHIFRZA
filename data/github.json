@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "username": "ashifrza",
   "bio": "Full-Stack Dev & AI Engineer | React \u00b7 Node.js \u00b7 Python | Building HireEdge \ud83d\ude80 | Open to roles in Bengaluru & Remote.",
   "followers": 4,
@@ -8,6 +8,42 @@
   "stars": 0,
   "forks": 0,
   "repos": [
+    {
+      "name": "VideoWithAi",
+      "description": "A full Next.js Project",
+      "html_url": "https://github.com/ashifrza/VideoWithAi",
+      "homepage": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-03T05:20:45Z"
+    },
+    {
+      "name": "gushwork-landing",
+      "description": "A landing Page.",
+      "html_url": "https://github.com/ashifrza/gushwork-landing",
+      "homepage": "https://gushwork-landing.vercel.app",
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-03T05:19:33Z"
+    },
+    {
+      "name": "Only-Html-Css-Js-Projects",
+      "description": null,
+      "html_url": "https://github.com/ashifrza/Only-Html-Css-Js-Projects",
+      "homepage": null,
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-02T06:37:43Z"
+    },
     {
       "name": "ASHIFRZA",
       "description": null,
@@ -18,7 +54,7 @@
       "forks_count": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-11-30T19:05:40Z"
+      "pushed_at": "2026-12-02T02:17:36Z"
     },
     {
       "name": "readmeStudio",
@@ -31,42 +67,6 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-10-19T15:48:04Z"
-    },
-    {
-      "name": "Only-Html-Css-Js-Projects",
-      "description": null,
-      "html_url": "https://github.com/ashifrza/Only-Html-Css-Js-Projects",
-      "homepage": null,
-      "language": "CSS",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-10-03T03:49:30Z"
-    },
-    {
-      "name": "gushwork-landing",
-      "description": "A landing Page.",
-      "html_url": "https://github.com/ashifrza/gushwork-landing",
-      "homepage": "https://gushwork-landing.vercel.app",
-      "language": "CSS",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-09-29T04:23:49Z"
-    },
-    {
-      "name": "VideoWithAi",
-      "description": "A full Next.js Project",
-      "html_url": "https://github.com/ashifrza/VideoWithAi",
-      "homepage": null,
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-09-29T04:22:26Z"
     },
     {
       "name": "Clientora",
