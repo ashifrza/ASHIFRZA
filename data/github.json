@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "username": "ashifrza",
   "bio": "Full-Stack Dev & AI Engineer | React \u00b7 Node.js \u00b7 Python | Building HireEdge \ud83d\ude80 | Open to roles in Bengaluru & Remote.",
   "followers": 4,
@@ -8,6 +8,42 @@
   "stars": 0,
   "forks": 0,
   "repos": [
+    {
+      "name": "transformer-maintenance-guide",
+      "description": "Practical transformer maintenance guide for technicians and beginners",
+      "html_url": "https://github.com/ashifrza/transformer-maintenance-guide",
+      "homepage": "",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-18T09:13:13Z"
+    },
+    {
+      "name": "readmeStudio",
+      "description": null,
+      "html_url": "https://github.com/ashifrza/readmeStudio",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-18T09:11:52Z"
+    },
+    {
+      "name": "gushwork-landing",
+      "description": "A landing Page.",
+      "html_url": "https://github.com/ashifrza/gushwork-landing",
+      "homepage": "https://gushwork-landing.vercel.app",
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-18T09:10:08Z"
+    },
     {
       "name": "ASHIFRZA",
       "description": null,
@@ -18,7 +54,7 @@
       "forks_count": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-16T17:10:25Z"
+      "pushed_at": "2026-12-17T12:57:38Z"
     },
     {
       "name": "VideoWithAi",
@@ -33,18 +69,6 @@
       "pushed_at": "2026-12-03T05:20:45Z"
     },
     {
-      "name": "gushwork-landing",
-      "description": "A landing Page.",
-      "html_url": "https://github.com/ashifrza/gushwork-landing",
-      "homepage": "https://gushwork-landing.vercel.app",
-      "language": "CSS",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-03T05:19:33Z"
-    },
-    {
       "name": "Only-Html-Css-Js-Projects",
       "description": null,
       "html_url": "https://github.com/ashifrza/Only-Html-Css-Js-Projects",
@@ -55,18 +79,6 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-12-02T06:37:43Z"
-    },
-    {
-      "name": "readmeStudio",
-      "description": null,
-      "html_url": "https://github.com/ashifrza/readmeStudio",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-10-19T15:48:04Z"
     },
     {
       "name": "Clientora",
@@ -115,18 +127,6 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-09-11T04:39:06Z"
-    },
-    {
-      "name": "transformer-maintenance-guide",
-      "description": "Practical transformer maintenance guide for technicians and beginners",
-      "html_url": "https://github.com/ashifrza/transformer-maintenance-guide",
-      "homepage": "",
-      "language": null,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-04-05T20:16:53Z"
     }
   ],
   "language_bytes": {
