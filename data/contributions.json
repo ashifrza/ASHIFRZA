@@ -1,43 +1,8 @@
 {
   "username": "ashifrza",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "source": "https://github.com/users/ashifrza/contributions",
   "days": [
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "level": 0,
@@ -1857,11 +1822,16 @@
       "date": "2026-12-19",
       "level": 2,
       "count": 4
+    },
+    {
+      "date": "2026-12-20",
+      "level": 2,
+      "count": 4
     }
   ],
   "stats": {
-    "total": 367,
-    "current_streak": 15,
+    "total": 371,
+    "current_streak": 16,
     "longest_streak": 23,
     "best_day": {
       "date": "2026-12-14",
@@ -1881,7 +1851,7 @@
       "2026-09": 102,
       "2026-10": 32,
       "2026-11": 32,
-      "2026-12": 89
+      "2026-12": 93
     }
   }
 }
