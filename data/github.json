@@ -1,13 +1,37 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "username": "ashifrza",
   "bio": "Full-Stack Dev & AI Engineer | React \u00b7 Node.js \u00b7 Python | Building HireEdge \ud83d\ude80 | Open to roles in Bengaluru & Remote.",
   "followers": 4,
-  "following": 5,
-  "public_repos": 10,
+  "following": 6,
+  "public_repos": 11,
   "stars": 0,
   "forks": 0,
   "repos": [
+    {
+      "name": "ASHIFRZA",
+      "description": null,
+      "html_url": "https://github.com/ashifrza/ASHIFRZA",
+      "homepage": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-21T10:55:19Z"
+    },
+    {
+      "name": "resume-match-assistant",
+      "description": null,
+      "html_url": "https://github.com/ashifrza/resume-match-assistant",
+      "homepage": "https://matchwise-preview.vercel.app",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-21T06:27:24Z"
+    },
     {
       "name": "Emotion_Detection",
       "description": null,
@@ -19,18 +43,6 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-12-20T05:30:05Z"
-    },
-    {
-      "name": "ASHIFRZA",
-      "description": null,
-      "html_url": "https://github.com/ashifrza/ASHIFRZA",
-      "homepage": null,
-      "language": "Python",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-19T11:58:54Z"
     },
     {
       "name": "transformer-maintenance-guide",
@@ -130,11 +142,12 @@
     }
   ],
   "language_bytes": {
-    "JavaScript": 424503,
-    "TypeScript": 352495,
-    "CSS": 111827,
+    "TypeScript": 616655,
+    "JavaScript": 528324,
+    "CSS": 264034,
     "SCSS": 97156,
     "HTML": 44695,
+    "PLpgSQL": 22938,
     "Python": 8131,
     "Dockerfile": 1263
   }

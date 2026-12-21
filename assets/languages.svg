@@ -7,27 +7,30 @@
 <text x="65" y="32" font-family="Consolas,monospace" font-size="10" fill="#b0b0a4" >THE CODE / PUBLIC REPOSITORIES</text>
 <path d="M30 47H930" stroke="#444940"/>
 <text x="30" y="82" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#f3eee2" font-weight="bold">A footprint in code.</text>
-<text x="930" y="79" font-family="Consolas,monospace" font-size="9" fill="#b0b0a4" text-anchor="end">SYNC 2026-12-20 UTC</text>
-<rect x="30.00" y="108" width="367.33" height="15" fill="#e49c79"/>
-<rect x="397.33" y="108" width="305.02" height="15" fill="#afc4af"/>
-<rect x="702.36" y="108" width="96.77" height="15" fill="#cfb277"/>
-<rect x="799.12" y="108" width="84.07" height="15" fill="#a2acbe"/>
-<rect x="883.20" y="108" width="38.68" height="15" fill="#c595a1"/>
-<rect x="921.87" y="108" width="7.04" height="15" fill="#888e83"/>
-<rect x="928.91" y="108" width="1.09" height="15" fill="#e49c79"/>
+<text x="930" y="79" font-family="Consolas,monospace" font-size="9" fill="#b0b0a4" text-anchor="end">SYNC 2026-12-21 UTC</text>
+<rect x="30.00" y="108" width="350.55" height="15" fill="#e49c79"/>
+<rect x="380.55" y="108" width="300.34" height="15" fill="#afc4af"/>
+<rect x="680.89" y="108" width="150.10" height="15" fill="#cfb277"/>
+<rect x="830.98" y="108" width="55.23" height="15" fill="#a2acbe"/>
+<rect x="886.21" y="108" width="25.41" height="15" fill="#c595a1"/>
+<rect x="911.62" y="108" width="13.04" height="15" fill="#888e83"/>
+<rect x="924.66" y="108" width="4.62" height="15" fill="#e49c79"/>
+<rect x="929.28" y="108" width="0.72" height="15" fill="#afc4af"/>
 <circle cx="33" cy="149" r="3" fill="#e49c79"/>
-<text x="45" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >JavaScript  40.8%</text>
+<text x="45" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >TypeScript  39.0%</text>
 <circle cx="336" cy="149" r="3" fill="#afc4af"/>
-<text x="348" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >TypeScript  33.9%</text>
+<text x="348" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >JavaScript  33.4%</text>
 <circle cx="639" cy="149" r="3" fill="#cfb277"/>
-<text x="651" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >CSS  10.8%</text>
+<text x="651" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >CSS  16.7%</text>
 <circle cx="33" cy="174" r="3" fill="#a2acbe"/>
-<text x="45" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >SCSS  9.3%</text>
+<text x="45" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >SCSS  6.1%</text>
 <circle cx="336" cy="174" r="3" fill="#c595a1"/>
-<text x="348" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >HTML  4.3%</text>
+<text x="348" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >HTML  2.8%</text>
 <circle cx="639" cy="174" r="3" fill="#888e83"/>
-<text x="651" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >Python  0.8%</text>
+<text x="651" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >PLpgSQL  1.4%</text>
 <circle cx="33" cy="199" r="3" fill="#e49c79"/>
-<text x="45" y="203" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >Dockerfile  0.1%</text>
+<text x="45" y="203" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >Python  0.5%</text>
+<circle cx="336" cy="199" r="3" fill="#afc4af"/>
+<text x="348" y="203" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >Dockerfile  0.1%</text>
 <text x="30" y="205" font-family="Consolas,monospace" font-size="9" fill="#b0b0a4" >Language bytes across non-fork public projects; excludes this profile. Not a skill rating.</text>
 </svg>
