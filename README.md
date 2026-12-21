@@ -52,7 +52,7 @@ My current public GitHub bio lists **HireEdge**, an AI interview preparation pla
 
 **Have something worth building?**
 
-[Portfolio](https://www.ashifrza.in/) · [LinkedIn](https://www.linkedin.com/in/ashifrza/) · [Email](mailto:ashifrza18@gmail.com)
+[Portfolio](https://www.ashifrza.in/) · [LinkedIn](https://www.linkedin.com/in/ashifrza/) · [Email](mailto:ashiffrza@gmail.com)
 
 <samp>ASHIF RZA / BUILD. LEARN. REPEAT.</samp>
 
