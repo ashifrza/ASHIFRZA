@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "username": "ashifrza",
   "bio": "Full-Stack Dev & AI Engineer | React \u00b7 Node.js \u00b7 Python | Building HireEdge \ud83d\ude80 | Open to roles in Bengaluru & Remote.",
   "followers": 4,
@@ -8,6 +8,18 @@
   "stars": 0,
   "forks": 0,
   "repos": [
+    {
+      "name": "transformer-maintenance-guide",
+      "description": "Practical transformer maintenance guide for technicians and beginners",
+      "html_url": "https://github.com/ashifrza/transformer-maintenance-guide",
+      "homepage": "",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-24T05:31:25Z"
+    },
     {
       "name": "ASHIFRZA",
       "description": null,
@@ -18,7 +30,7 @@
       "forks_count": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-22T13:56:15Z"
+      "pushed_at": "2026-12-23T13:42:48Z"
     },
     {
       "name": "resume-match-assistant",
@@ -43,18 +55,6 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-12-20T05:30:05Z"
-    },
-    {
-      "name": "transformer-maintenance-guide",
-      "description": "Practical transformer maintenance guide for technicians and beginners",
-      "html_url": "https://github.com/ashifrza/transformer-maintenance-guide",
-      "homepage": "",
-      "language": null,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-18T09:13:13Z"
     },
     {
       "name": "readmeStudio",
