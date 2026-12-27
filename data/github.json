@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "username": "ashifrza",
   "bio": "Full-Stack Dev & AI Engineer | React \u00b7 Node.js \u00b7 Python | Building HireEdge \ud83d\ude80 | Open to roles in Bengaluru & Remote.",
   "followers": 4,
@@ -8,6 +8,18 @@
   "stars": 0,
   "forks": 0,
   "repos": [
+    {
+      "name": "Only-Html-Css-Js-Projects",
+      "description": null,
+      "html_url": "https://github.com/ashifrza/Only-Html-Css-Js-Projects",
+      "homepage": null,
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-27T05:45:21Z"
+    },
     {
       "name": "ASHIFRZA",
       "description": null,
@@ -18,7 +30,7 @@
       "forks_count": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-25T13:41:04Z"
+      "pushed_at": "2026-12-26T12:57:22Z"
     },
     {
       "name": "transformer-maintenance-guide",
@@ -93,18 +105,6 @@
       "pushed_at": "2026-12-03T05:20:45Z"
     },
     {
-      "name": "Only-Html-Css-Js-Projects",
-      "description": null,
-      "html_url": "https://github.com/ashifrza/Only-Html-Css-Js-Projects",
-      "homepage": null,
-      "language": "CSS",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-02T06:37:43Z"
-    },
-    {
       "name": "Clientora",
       "description": "A Customer Relationship Managements System.",
       "html_url": "https://github.com/ashifrza/Clientora",
@@ -143,10 +143,10 @@
   ],
   "language_bytes": {
     "TypeScript": 616655,
-    "JavaScript": 528324,
-    "CSS": 264034,
+    "JavaScript": 611308,
+    "CSS": 413476,
+    "HTML": 161887,
     "SCSS": 97156,
-    "HTML": 44695,
     "PLpgSQL": 22938,
     "Python": 8131,
     "Dockerfile": 1263
