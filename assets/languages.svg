@@ -7,23 +7,23 @@
 <text x="65" y="32" font-family="Consolas,monospace" font-size="10" fill="#b0b0a4" >THE CODE / PUBLIC REPOSITORIES</text>
 <path d="M30 47H930" stroke="#444940"/>
 <text x="30" y="82" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#f3eee2" font-weight="bold">A footprint in code.</text>
-<text x="930" y="79" font-family="Consolas,monospace" font-size="9" fill="#b0b0a4" text-anchor="end">SYNC 2026-12-27 UTC</text>
-<rect x="30.00" y="108" width="287.14" height="15" fill="#e49c79"/>
-<rect x="317.14" y="108" width="284.65" height="15" fill="#afc4af"/>
-<rect x="601.79" y="108" width="192.53" height="15" fill="#cfb277"/>
-<rect x="794.32" y="108" width="75.38" height="15" fill="#a2acbe"/>
-<rect x="869.70" y="108" width="45.24" height="15" fill="#c595a1"/>
-<rect x="914.94" y="108" width="10.68" height="15" fill="#888e83"/>
-<rect x="925.63" y="108" width="3.79" height="15" fill="#e49c79"/>
+<text x="930" y="79" font-family="Consolas,monospace" font-size="9" fill="#b0b0a4" text-anchor="end">SYNC 2026-12-28 UTC</text>
+<rect x="30.00" y="108" width="286.25" height="15" fill="#e49c79"/>
+<rect x="316.25" y="108" width="285.43" height="15" fill="#afc4af"/>
+<rect x="601.68" y="108" width="191.94" height="15" fill="#cfb277"/>
+<rect x="793.62" y="108" width="76.28" height="15" fill="#a2acbe"/>
+<rect x="869.89" y="108" width="45.10" height="15" fill="#c595a1"/>
+<rect x="914.99" y="108" width="10.65" height="15" fill="#888e83"/>
+<rect x="925.64" y="108" width="3.77" height="15" fill="#e49c79"/>
 <rect x="929.41" y="108" width="0.59" height="15" fill="#afc4af"/>
 <circle cx="33" cy="149" r="3" fill="#e49c79"/>
-<text x="45" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >TypeScript  31.9%</text>
+<text x="45" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >TypeScript  31.8%</text>
 <circle cx="336" cy="149" r="3" fill="#afc4af"/>
-<text x="348" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >JavaScript  31.6%</text>
+<text x="348" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >JavaScript  31.7%</text>
 <circle cx="639" cy="149" r="3" fill="#cfb277"/>
-<text x="651" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >CSS  21.4%</text>
+<text x="651" y="153" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >CSS  21.3%</text>
 <circle cx="33" cy="174" r="3" fill="#a2acbe"/>
-<text x="45" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >HTML  8.4%</text>
+<text x="45" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >HTML  8.5%</text>
 <circle cx="336" cy="174" r="3" fill="#c595a1"/>
 <text x="348" y="178" font-family="Consolas,monospace" font-size="11" fill="#b0b0a4" >SCSS  5.0%</text>
 <circle cx="639" cy="174" r="3" fill="#888e83"/>
