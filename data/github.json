@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "username": "ashifrza",
   "bio": "Full-Stack Dev & AI Engineer | React \u00b7 Node.js \u00b7 Python | Building HireEdge \ud83d\ude80 | Open to roles in Bengaluru & Remote.",
   "followers": 4,
   "following": 6,
-  "public_repos": 11,
+  "public_repos": 12,
   "stars": 0,
   "forks": 0,
   "repos": [
     {
-      "name": "Only-Html-Css-Js-Projects",
+      "name": "StayNest",
       "description": null,
-      "html_url": "https://github.com/ashifrza/Only-Html-Css-Js-Projects",
+      "html_url": "https://github.com/ashifrza/StayNest",
       "homepage": null,
-      "language": "CSS",
+      "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-28T10:26:25Z"
+      "pushed_at": "2026-12-28T19:46:04Z"
     },
     {
       "name": "ASHIFRZA",
@@ -30,7 +30,19 @@
       "forks_count": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-27T13:09:56Z"
+      "pushed_at": "2026-12-28T16:31:14Z"
+    },
+    {
+      "name": "Only-Html-Css-Js-Projects",
+      "description": null,
+      "html_url": "https://github.com/ashifrza/Only-Html-Css-Js-Projects",
+      "homepage": null,
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-28T10:26:25Z"
     },
     {
       "name": "transformer-maintenance-guide",
@@ -142,12 +154,13 @@
     }
   ],
   "language_bytes": {
+    "JavaScript": 676397,
     "TypeScript": 616655,
-    "JavaScript": 614878,
-    "CSS": 413476,
+    "CSS": 415913,
     "HTML": 164317,
     "SCSS": 97156,
     "PLpgSQL": 22938,
+    "EJS": 12776,
     "Python": 8131,
     "Dockerfile": 1263
   }
