@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "username": "ashifrza",
   "bio": "Full-Stack Dev & AI Engineer | React \u00b7 Node.js \u00b7 Python | Building HireEdge \ud83d\ude80 | Open to roles in Bengaluru & Remote.",
   "followers": 4,
@@ -8,6 +8,18 @@
   "stars": 0,
   "forks": 0,
   "repos": [
+    {
+      "name": "resume-match-assistant",
+      "description": null,
+      "html_url": "https://github.com/ashifrza/resume-match-assistant",
+      "homepage": "https://matchwise-preview.vercel.app",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2027-01-02T06:56:02Z"
+    },
     {
       "name": "ASHIFRZA",
       "description": null,
@@ -18,7 +30,7 @@
       "forks_count": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-31T14:27:34Z"
+      "pushed_at": "2027-01-01T14:54:43Z"
     },
     {
       "name": "StayNest",
@@ -55,18 +67,6 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-12-24T05:31:25Z"
-    },
-    {
-      "name": "resume-match-assistant",
-      "description": null,
-      "html_url": "https://github.com/ashifrza/resume-match-assistant",
-      "homepage": "https://matchwise-preview.vercel.app",
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-21T06:27:24Z"
     },
     {
       "name": "Emotion_Detection",
@@ -154,8 +154,8 @@
     }
   ],
   "language_bytes": {
-    "JavaScript": 676397,
-    "TypeScript": 616655,
+    "JavaScript": 676946,
+    "TypeScript": 617221,
     "CSS": 415913,
     "HTML": 164317,
     "SCSS": 97156,
